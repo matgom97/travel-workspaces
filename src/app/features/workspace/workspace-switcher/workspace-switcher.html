@@ -1,1 +1,15 @@
-<p>workspace-switcher works!</p>
+<h2>Select Workspace</h2>
+
+<div class="workspace-list">
+
+  @for (workspace of workspaces; track workspace.workspaceId)
+  {
+    <button
+      type="button"
+      (click)="selectWorkspace(workspace)"
+    >
+      {{ workspace.name }}
+    </button>
+  }
+
+</div>
