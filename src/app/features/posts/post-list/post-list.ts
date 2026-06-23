@@ -28,12 +28,16 @@ export class PostList implements OnInit {
       .subscribe({
         next: (posts) => {
 
-           console.log('Posts recibidos', posts);
+          console.log('Posts recibidos', posts);
 
 
           this.posts =
             posts.slice(0, 10);
-console.log('Cantidad:', this.posts.length);
+          console.log('Cantidad:', this.posts.length);
+
+          console.log(this.posts);
+          
+          
         },
         error: (error) => {
           console.error(error);
