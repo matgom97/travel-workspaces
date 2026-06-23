@@ -1,1 +1,42 @@
-<p>post-list works!</p>
+<h1>Posts</h1>
+
+<p>Total Posts: {{ posts.length }}</p>
+
+<div *ngIf="posts.length === 0">
+  <p>Loading posts...</p>
+</div>
+
+<div *ngIf="posts.length > 0">
+
+  <div
+    class="card"
+    *ngFor="let post of posts"
+  >
+
+    <h3>{{ post.title }}</h3>
+
+    <p>{{ post.body }}</p>
+
+    <small>
+      User: {{ post.userId }}
+    </small>
+
+    <div class="actions">
+
+      <button type="button">
+        View
+      </button>
+
+      <button type="button">
+        Edit
+      </button>
+
+      <button type="button">
+        Delete
+      </button>
+
+    </div>
+
+  </div>
+
+</div>
